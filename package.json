@@ -1,6 +1,6 @@
 {
   "name": "ts-dropped-sample-counter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tracks why events get dropped and reports periodic totals by reason.",
   "type": "module",
   "main": "src/index.js",
